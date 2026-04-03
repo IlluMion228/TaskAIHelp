@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "527864393518",
+    "project_id": "taskhelp-116d9",
+    "storage_bucket": "taskhelp-116d9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:527864393518:android:85b051287a9dc6eb4714bf",
+        "android_client_info": {
+          "package_name": "com.example.taskhep"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzq91rI-eda1ONXiCzJoJz99XLfeJBumE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

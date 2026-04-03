@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.TaskAIHelp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/neon_purple</item>
+        <item name="colorSecondary">@color/neon_blue</item>
+        <item name="android:windowBackground">@color/background_light</item>
+        <item name="colorSurface">@color/surface_light</item>
+
+        <!-- Shape customizations -->
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.TaskAIHelp.Large</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.TaskAIHelp.Medium</item>
+    </style>
+
+    <style name="Theme.TaskAIHelp" parent="Base.Theme.TaskAIHelp" />
+
+    <style name="ShapeAppearance.TaskAIHelp.Medium" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <style name="ShapeAppearance.TaskAIHelp.Large" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerSize">28dp</item>
+    </style>
+</resources>
